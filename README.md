@@ -6,7 +6,7 @@
 <!-- ANIMATED INTRO -->
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=4200&pause=900&color=00F7FF&center=true&vCenter=true&repeat=true&width=650&height=70&lines=Hi+I'm+Bill+stecu;Welcome+to+my+digital+world;Turning+ideas+into+reality;Always+learning%2C+always+building" alt="Hi I'm Bill stecu"/>
 
-<br>
+<br><br>
 
 <!-- SOCIAL LINKS -->
 <a href="https://github.com/BillSijaspren">
@@ -18,6 +18,11 @@
 
 <br><br>
 
+<!-- PROFILE VIEWS: BELOW SOCIAL LINKS -->
+<img src="https://komarev.com/ghpvc/?username=BillSijaspren&label=PROFILE%20VIEWS&color=E87900&style=flat" alt="Profile Views"/>
+
+<br><br>
+
 <img src="https://img.shields.io/badge/SYSTEM-ONLINE-00F7FF?style=flat-square"/>
 <img src="https://img.shields.io/badge/STATUS-LEARNING-9D7BFF?style=flat-square"/>
 <img src="https://img.shields.io/badge/MODE-DEVELOPMENT-00D4AA?style=flat-square"/>
@@ -25,15 +30,7 @@
 </div>
 
 ---
-<br>
 
-<!-- PROFILE VIEWS -->
-<img src="https://komarev.com/ghpvc/?username=BillSijaspren&label=PROFILE%20VIEWS&color=E87900&style=flat" alt="Profile Views"/>
-
-<br>
-
-
-<!-- ABOUT ME -->
 <h2 align="center">👨‍💻 ABOUT ME</h2>
 
 <div align="center">
@@ -56,7 +53,6 @@ My mission is to keep improving, build meaningful projects, solve problems, and 
 
 ---
 
-<!-- MY WORLD -->
 <h2 align="center">🎬 MY WORLD</h2>
 
 <div align="center">
@@ -67,7 +63,6 @@ My mission is to keep improving, build meaningful projects, solve problems, and 
 
 ---
 
-<!-- SYSTEM CORE -->
 <h1 align="center">⚡ SYSTEM CORE</h1>
 
 <table width="100%">
@@ -99,7 +94,6 @@ My mission is to keep improving, build meaningful projects, solve problems, and 
 
 ---
 
-<!-- TECHNOLOGY MATRIX -->
 <h1 align="center">🧠 TECHNOLOGY MATRIX</h1>
 
 <h3 align="center">Languages & Development</h3>
@@ -118,7 +112,6 @@ My mission is to keep improving, build meaningful projects, solve problems, and 
 
 ---
 
-<!-- FUTURE PROJECTS -->
 <h1 align="center">🚀 FUTURE PROJECTS</h1>
 
 <table width="100%">
@@ -146,7 +139,6 @@ Experimenting with tools and technologies.
 
 ---
 
-<!-- GITHUB ANALYTICS -->
 <h1 align="center">📊 GITHUB ANALYTICS</h1>
 
 <div align="center">
@@ -165,7 +157,6 @@ Experimenting with tools and technologies.
 
 ---
 
-<!-- CONTRIBUTION GRAPH -->
 <h1 align="center">🌌 CONTRIBUTION GRAPH</h1>
 
 <div align="center">
@@ -176,7 +167,6 @@ Experimenting with tools and technologies.
 
 ---
 
-<!-- CONTACT -->
 <h1 align="center">🌐 CONTACT CHANNELS</h1>
 
 <div align="center">
@@ -195,7 +185,6 @@ Experimenting with tools and technologies.
 
 ---
 
-<!-- FOOTER -->
 <div align="center">
 
 <h2>◇ END OF TRANSMISSION</h2>
@@ -205,4 +194,3 @@ Experimenting with tools and technologies.
 **Thanks for visiting my digital world!**
 
 </div>
-
