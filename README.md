@@ -26,10 +26,11 @@
 
 ---
 <br>
+
 <!-- PROFILE VIEWS -->
 <img src="https://komarev.com/ghpvc/?username=BillSijaspren&label=PROFILE%20VIEWS&color=E87900&style=flat" alt="Profile Views"/>
 
-<br><br>
+<br>
 
 
 <!-- ABOUT ME -->
