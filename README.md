@@ -1,21 +1,19 @@
- <div align="center">
+<div align="center">
 
 <!-- HEADER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:172554,100:581c87&height=200&section=header&text=BILL%20STECU&fontSize=58&fontColor=00F7FF&animation=fadeIn&fontAlignY=35&desc=SOFTWARE%20DEVELOPER%20%7C%20TECH%20ENTHUSIAST&descSize=14&descAlignY=55"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:172554,100:581c87&height=220&section=header&text=BILL%20STECU&fontSize=58&fontColor=00F7FF&animation=fadeIn&fontAlignY=35&desc=SOFTWARE%20DEVELOPER%20%7C%20TECH%20ENTHUSIAST&descSize=14&descAlignY=55"/>
 
 <!-- ANIMATED INTRO -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=27&duration=2500&pause=1000&color=00F7FF&center=true&vCenter=true&width=500&height=60&lines=Hi+I'm+Bill+stecu+%F0%9F%91%8B;Welcome+To+My+Digital+World;Developer+In+Progress...;Turning+Ideas+Into+Reality" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=4200&pause=900&color=00F7FF&center=true&vCenter=true&repeat=true&width=650&height=70&lines=Hi+I'm+Bill+stecu;Welcome+to+my+digital+world;Turning+ideas+into+reality;Always+learning%2C+always+building" alt="Hi I'm Bill stecu"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=13&duration=3000&pause=1000&color=9D7BFF&center=true&vCenter=true&width=400&lines=SYSTEM+INITIALIZED...;LOADING+DEVELOPER+PROFILE...;ACCESS+GRANTED+%E2%9C%93"/>
+<br>
 
-<br><br>
-
-<!-- PROFILE COUNTER -->
+<!-- PROFILE VIEWS -->
 <img src="https://komarev.com/ghpvc/?username=BillSijaspren&label=PROFILE%20VIEWS&color=E87900&style=flat" alt="Profile Views"/>
 
 <br><br>
 
-<!-- SOCIAL BUTTONS -->
+<!-- SOCIAL LINKS -->
 <a href="https://github.com/BillSijaspren">
 <img src="https://img.shields.io/badge/GITHUB-161B22?style=for-the-badge&logo=github&logoColor=00F7FF"/>
 </a>
@@ -25,61 +23,56 @@
 
 <br><br>
 
-<img src="https://img.shields.io/badge/SYSTEM-ONLINE-00D9FF?style=flat-square"/>
-<img src="https://img.shields.io/badge/STATUS-LEARNING-8957E5?style=flat-square"/>
-<img src="https://img.shields.io/badge/MODE-DEVELOPMENT-00C896?style=flat-square"/>
+<img src="https://img.shields.io/badge/SYSTEM-ONLINE-00F7FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/STATUS-LEARNING-9D7BFF?style=flat-square"/>
+<img src="https://img.shields.io/badge/MODE-DEVELOPMENT-00D4AA?style=flat-square"/>
 
 </div>
 
 ---
+
+<!-- ABOUT ME -->
+<h2 align="center">👨‍💻 ABOUT ME</h2>
 
 <div align="center">
 
-# ✦ ABOUT ME
+### Welcome to my digital space!
 
-### Hello, World! I'm Bill stecu 👋
+I'm a technology enthusiast who loves exploring programming, web development, and creative digital projects.
 
-</div>
+I enjoy learning how software works, experimenting with new technologies, and transforming ideas into functional applications.
 
-<p align="center">
-  Welcome to my digital space!
-  <br>
-  I'm a technology enthusiast who loves exploring programming,
-  web development, and creative digital projects.
-  <br><br>
-  I enjoy learning how software works, experimenting with new technologies,
-  and transforming ideas into functional applications.
-  <br><br>
-  My mission is to keep improving, build meaningful projects,
-  and create something that makes a difference.
-</p>
+My mission is to keep improving, build meaningful projects, solve problems, and create something that makes a difference.
 
-<div align="center">
+**Currently learning. Constantly creating. Always evolving.**
 
-*"Code your vision. Build your future. Never stop learning."*
+<br>
+
+*"Dream in ideas. Build with code. Grow through every challenge."*
 
 </div>
 
 ---
----
+
+<!-- MY WORLD -->
 <h2 align="center">🎬 MY WORLD</h2>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/BillSijaspren/BillSijaspren/main/bill_world_34s.gif" width="100%" alt="My World">
-</div>
 
-Ternyata cinta beda dimensi setulus itu ya apalagi cinta beda agama....
+<img src="https://raw.githubusercontent.com/BillSijaspren/BillSijaspren/main/bill_world_34s.gif" width="100%" alt="My World Animation"/>
+
+</div>
 
 ---
 
+<!-- SYSTEM CORE -->
+<h1 align="center">⚡ SYSTEM CORE</h1>
 
-# ⚡ SYSTEM CORE
-
-<table>
+<table width="100%">
 <tr>
 <td width="50%" valign="top">
 
-### 💻 WHAT I DO
+<h3>💻 WHAT I DO</h3>
 
 - Web Development
 - Creative Programming
@@ -90,7 +83,7 @@ Ternyata cinta beda dimensi setulus itu ya apalagi cinta beda agama....
 </td>
 <td width="50%" valign="top">
 
-### 🎯 MY OBJECTIVES
+<h3>🎯 MY OBJECTIVES</h3>
 
 - Master Programming
 - Build Useful Applications
@@ -104,49 +97,33 @@ Ternyata cinta beda dimensi setulus itu ya apalagi cinta beda agama....
 
 ---
 
-# 🧠 TECHNOLOGY MATRIX
+<!-- TECHNOLOGY MATRIX -->
+<h1 align="center">🧠 TECHNOLOGY MATRIX</h1>
+
+<h3 align="center">Languages & Development</h3>
 
 <div align="center">
 
-### Languages & Development
+<img src="https://skillicons.dev/icons?i=html,css,js,python&theme=dark"/>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,python,php,java,cpp&theme=dark&perline=7"/>
+<br><br>
 
-### Tools & Platforms
+<h3>Tools & Platforms</h3>
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,mysql,nodejs&theme=dark&perline=6"/>
+<img src="https://skillicons.dev/icons?i=github,vscode,git&theme=dark"/>
 
 </div>
 
 ---
 
-# 🚀 PROJECT SHOWCASE
+<!-- FUTURE PROJECTS -->
+<h1 align="center">🚀 FUTURE PROJECTS</h1>
 
-<table>
+<table width="100%">
 <tr>
 <td width="50%" valign="top">
 
-### 🌐 WEB DEVELOPMENT
-
-**Personal Website**
-
-Creating modern and responsive web experiences.
-
-</td>
-<td width="50%" valign="top">
-
-### ⚙️ CREATIVE PROJECTS
-
-**Digital Experiments**
-
-Exploring creative ideas through programming.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 💡 FUTURE PROJECTS
+<h3>💡 FUTURE PROJECTS</h3>
 
 **Next Generation**
 
@@ -155,7 +132,7 @@ Building new ideas and useful applications.
 </td>
 <td width="50%" valign="top">
 
-### 🔬 TECH EXPLORATION
+<h3>🔬 TECH EXPLORATION</h3>
 
 **Learning Lab**
 
@@ -167,60 +144,63 @@ Experimenting with tools and technologies.
 
 ---
 
-# 📊 GITHUB ANALYTICS
+<!-- GITHUB ANALYTICS -->
+<h1 align="center">📊 GITHUB ANALYTICS</h1>
 
 <div align="center">
 
-<img width="95%" src="https://github-readme-stats.vercel.app/api?username=BillSijaspren&show_icons=true&hide_border=true&bg_color=080D1A&title_color=00F7FF&icon_color=9D7BFF&text_color=FFFFFF"/>
+<img width="95%" src="https://github-stats-extended.vercel.app/api?username=BillSijaspren&show_icons=true&include_all_commits=true&hide_border=true&bg_color=080D1A&title_color=00F7FF&icon_color=9D7BFF&text_color=FFFFFF" alt="GitHub Stats"/>
 
 <br><br>
 
-<img width="95%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BillSijaspren&layout=compact&hide_border=true&bg_color=080D1A&title_color=00F7FF&text_color=FFFFFF"/>
+<img width="95%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=BillSijaspren&layout=compact&langs_count=8&hide_border=true&bg_color=080D1A&title_color=00F7FF&text_color=FFFFFF" alt="Top Languages"/>
 
 <br><br>
 
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=BillSijaspren&hide_border=true&background=080D1A&ring=00F7FF&fire=9D7BFF&currStreakLabel=00F7FF&sideLabels=FFFFFF&dates=888888"/>
+<img width="95%" src="https://streak-stats.demolab.com/?user=BillSijaspren&theme=github-dark-blue&hide_border=true&background=080D1A&ring=00F7FF&fire=9D7BFF&currStreakLabel=00F7FF&sideLabels=FFFFFF&dates=888888" alt="GitHub Streak"/>
 
 </div>
 
 ---
 
-# 🌌 CONTRIBUTION GRAPH
+<!-- CONTRIBUTION GRAPH -->
+<h1 align="center">🌌 CONTRIBUTION GRAPH</h1>
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=BillSijaspren&bg_color=080D1A&color=00F7FF&line=8957E5&point=FFFFFF&area=true&hide_border=true"/>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BillSijaspren&theme=github_dark" alt="Contribution Graph"/>
 
 </div>
 
 ---
 
-# 🌐 CONTACT CHANNELS
+<!-- CONTACT -->
+<h1 align="center">🌐 CONTACT CHANNELS</h1>
 
 <div align="center">
 
 <a href="https://github.com/BillSijaspren">
-<img src="https://img.shields.io/badge/GITHUB-Visit%20Profile-161B22?style=for-the-badge&logo=github&logoColor=00F7FF"/>
+<img src="https://img.shields.io/badge/GITHUB-VISIT%20PROFILE-161B22?style=for-the-badge&logo=github&logoColor=00F7FF"/>
 </a>
 
+<br><br>
+
 <a href="https://instagram.com/billskiee.28">
-<img src="https://img.shields.io/badge/INSTAGRAM-@billskiee.28-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+<img src="https://img.shields.io/badge/INSTAGRAM-@BILLSKIEE.28-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
 
 </div>
 
 ---
 
+<!-- FOOTER -->
 <div align="center">
 
-### ◈ END OF TRANSMISSION
+<h2>◇ END OF TRANSMISSION</h2>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=450&lines=THANKS+FOR+VISITING+MY+PROFILE;KEEP+LEARNING+KEEP+BUILDING;SEE+YOU+IN+THE+NEXT+PROJECT!" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:581c87,50:172554,100:020617&height=120&section=footer"/>
 
-<br>
-
-**BUILT WITH PASSION · POWERED BY CURIOSITY**
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:581c87,50:172554,100:020617&height=130&section=footer"/>
+**Thanks for visiting my digital world!**
 
 </div>
+
