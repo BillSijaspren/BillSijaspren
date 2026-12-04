@@ -8,11 +8,6 @@
 
 <br>
 
-<!-- PROFILE VIEWS -->
-<img src="https://komarev.com/ghpvc/?username=BillSijaspren&label=PROFILE%20VIEWS&color=E87900&style=flat" alt="Profile Views"/>
-
-<br><br>
-
 <!-- SOCIAL LINKS -->
 <a href="https://github.com/BillSijaspren">
 <img src="https://img.shields.io/badge/GITHUB-161B22?style=for-the-badge&logo=github&logoColor=00F7FF"/>
@@ -30,6 +25,12 @@
 </div>
 
 ---
+<br>
+<!-- PROFILE VIEWS -->
+<img src="https://komarev.com/ghpvc/?username=BillSijaspren&label=PROFILE%20VIEWS&color=E87900&style=flat" alt="Profile Views"/>
+
+<br><br>
+
 
 <!-- ABOUT ME -->
 <h2 align="center">👨‍💻 ABOUT ME</h2>
